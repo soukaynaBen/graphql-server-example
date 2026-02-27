@@ -1,0 +1,41 @@
+{
+  "name": "graphql-server-example",
+  "version": "1.0.0",
+  "scripts": {
+    "compile": "tsc",
+    "start": "npm run compile && nodemon ./dist/index.js",
+    "dev": "ts-node-dev --respawn ./src/index.ts",
+    "test": "jest",
+    "generate": "graphql-codegen"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "engines": {
+    "node": ">=18.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@apollo/datasource-rest": "^6.4.1",
+    "@apollo/server": "^5.4.0",
+    "@parcel/watcher": "^2.5.6",
+    "concurrently": "^9.2.1",
+    "graphql": "^16.13.0",
+    "graphql-tag": "^2.12.6",
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0"
+  },
+  "devDependencies": {
+    "@graphql-codegen/cli": "^6.1.2",
+    "@graphql-codegen/typescript": "^5.0.8",
+    "@graphql-codegen/typescript-resolvers": "^5.1.6",
+    "@types/node": "^25.3.1",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.9.3"
+  }
+}
