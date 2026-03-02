@@ -4,9 +4,9 @@
   "scripts": {
     "compile": "tsc",
     "start": "npm run compile && nodemon ./dist/index.js",
-    "dev": "ts-node-dev --respawn ./src/index.ts",
+    "dev": "concurrently \"tsnd --respawn --watch ./**/*.graphql ./src/index.ts\" \"npm run generate\"",
     "test": "jest",
-    "generate": "graphql-codegen"
+    "generate": "graphql-codegen --watch \"src/schema.qraphql\""
   },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
